@@ -1,0 +1,1102 @@
+{
+ "_note": "Synthetic eval claims. No real people, policies or vehicles.",
+ "claims": [
+  {
+   "id": "hi-00",
+   "lang": "hi",
+   "style": "words",
+   "policy": "CAR78873627",
+   "vehicle": "MH01FDE9711",
+   "datetime": {
+    "template": "kal raat {h12} baje",
+    "day": 1,
+    "hour": 20,
+    "minute": 0
+   },
+   "location": "Koramangala water tank",
+   "parts_phrase": "darwaza aur side mirror",
+   "parts": [
+    "door",
+    "side mirror"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "en-01",
+   "lang": "en",
+   "style": "latin",
+   "policy": "RVA73091141",
+   "vehicle": "GJ02SY6148",
+   "datetime": {
+    "template": "yesterday at {h12}:{mm} pm",
+    "day": 1,
+    "hour": 22,
+    "minute": 15
+   },
+   "location": "Andheri east station road",
+   "parts_phrase": "headlight and bonnet",
+   "parts": [
+    "headlight",
+    "bonnet"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "kn-02",
+   "lang": "kn",
+   "style": "latin",
+   "policy": "SGI7750012",
+   "vehicle": "TS12UK5712",
+   "datetime": {
+    "template": "ಇಂದು ಬೆಳಿಗ್ಗೆ {h12}:{mm} ಗಂಟೆಗೆ",
+    "day": 0,
+    "hour": 7,
+    "minute": 45
+   },
+   "location": "Patia square",
+   "parts_phrase": "ಬಾಗಿಲು ಮತ್ತು ಗಾಜು",
+   "parts": [
+    "door",
+    "windshield"
+   ],
+   "third_party": true,
+   "tp_vehicle": "MH52US2907",
+   "injury": false
+  },
+  {
+   "id": "ta-03",
+   "lang": "ta",
+   "style": "latin",
+   "policy": "RVA8469788",
+   "vehicle": "KA74E1800",
+   "datetime": {
+    "template": "நேற்று இரவு {h12} மணிக்கு",
+    "day": 1,
+    "hour": 23,
+    "minute": 0
+   },
+   "location": "Anna Nagar roundabout",
+   "parts_phrase": "ஹெட்லைட் மற்றும் டயர்",
+   "parts": [
+    "headlight",
+    "tyre"
+   ],
+   "third_party": true,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "te-04",
+   "lang": "te",
+   "style": "latin",
+   "policy": "RVA84864887",
+   "vehicle": "KL56K5407",
+   "datetime": {
+    "template": "నిన్న రాత్రి {h12} గంటలకు",
+    "day": 1,
+    "hour": 19,
+    "minute": 0
+   },
+   "location": "Salt Lake bypass",
+   "parts_phrase": "బంపర్ మరియు అద్దం",
+   "parts": [
+    "bumper",
+    "windshield"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "hi-05",
+   "lang": "hi",
+   "style": "words",
+   "policy": "MOT8149534",
+   "vehicle": "MH25RS2821",
+   "datetime": {
+    "template": "aaj subah {h12} baje",
+    "day": 0,
+    "hour": 11,
+    "minute": 0
+   },
+   "location": "Andheri east station road",
+   "parts_phrase": "aage ka bumper toot gaya",
+   "parts": [
+    "front bumper"
+   ],
+   "third_party": true,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "en-06",
+   "lang": "en",
+   "style": "words",
+   "policy": "ZT1784726",
+   "vehicle": "GJ09JS7064",
+   "datetime": {
+    "template": "yesterday at {h12}:{mm} pm",
+    "day": 1,
+    "hour": 20,
+    "minute": 45
+   },
+   "location": "MG Road metro station",
+   "parts_phrase": "headlight and bonnet",
+   "parts": [
+    "headlight",
+    "bonnet"
+   ],
+   "third_party": true,
+   "tp_vehicle": "WB70W4257",
+   "injury": false
+  },
+  {
+   "id": "kn-07",
+   "lang": "kn",
+   "style": "latin",
+   "policy": "ZT52059972",
+   "vehicle": "UP29VE9269",
+   "datetime": {
+    "template": "ಇಂದು ಬೆಳಿಗ್ಗೆ {h12}:{mm} ಗಂಟೆಗೆ",
+    "day": 0,
+    "hour": 6,
+    "minute": 30
+   },
+   "location": "Salt Lake bypass",
+   "parts_phrase": "ಬಂಪರ್ ಮತ್ತು ಹೆಡ್‌ಲೈಟ್",
+   "parts": [
+    "bumper",
+    "headlight"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "ta-08",
+   "lang": "ta",
+   "style": "native",
+   "policy": "HLP0161055",
+   "vehicle": "KA04SL5975",
+   "datetime": {
+    "template": "இன்று காலை {h12}:{mm} மணிக்கு",
+    "day": 0,
+    "hour": 8,
+    "minute": 0
+   },
+   "location": "Hosur Road flyover",
+   "parts_phrase": "ஹெட்லைட் மற்றும் டயர்",
+   "parts": [
+    "headlight",
+    "tyre"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "te-09",
+   "lang": "te",
+   "style": "native",
+   "policy": "PVT7502874",
+   "vehicle": "TS86NA8712",
+   "datetime": {
+    "template": "ఈరోజు ఉదయం {h12}:{mm} గంటలకు",
+    "day": 0,
+    "hour": 9,
+    "minute": 40
+   },
+   "location": "Salt Lake bypass",
+   "parts_phrase": "బంపర్ మరియు అద్దం",
+   "parts": [
+    "bumper",
+    "windshield"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "hi-10",
+   "lang": "hi",
+   "style": "roman_hi",
+   "policy": "MOT76186746",
+   "vehicle": "WB96DR4020",
+   "datetime": {
+    "template": "kal raat {h12} baje",
+    "day": 1,
+    "hour": 23,
+    "minute": 0
+   },
+   "location": "Sector 18 market",
+   "parts_phrase": "bike ka mudguard aur headlight",
+   "parts": [
+    "mudguard",
+    "headlight"
+   ],
+   "third_party": true,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "en-11",
+   "lang": "en",
+   "style": "words",
+   "policy": "PVT59530421",
+   "vehicle": "HR02PJ5233",
+   "datetime": {
+    "template": "yesterday at {h12}:{mm} pm",
+    "day": 1,
+    "hour": 23,
+    "minute": 0
+   },
+   "location": "Andheri east station road",
+   "parts_phrase": "the front bumper and the left door",
+   "parts": [
+    "front bumper",
+    "door"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "kn-12",
+   "lang": "kn",
+   "style": "latin",
+   "policy": "MOT2975504",
+   "vehicle": "PB74S4287",
+   "datetime": {
+    "template": "ಇಂದು ಬೆಳಿಗ್ಗೆ {h12}:{mm} ಗಂಟೆಗೆ",
+    "day": 0,
+    "hour": 8,
+    "minute": 0
+   },
+   "location": "Sector 18 market",
+   "parts_phrase": "ಬಾಗಿಲು ಮತ್ತು ಗಾಜು",
+   "parts": [
+    "door",
+    "windshield"
+   ],
+   "third_party": true,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "ta-13",
+   "lang": "ta",
+   "style": "latin",
+   "policy": "MOT76186746",
+   "vehicle": "WB96DR4020",
+   "datetime": {
+    "template": "இன்று காலை {h12}:{mm} மணிக்கு",
+    "day": 0,
+    "hour": 10,
+    "minute": 30
+   },
+   "location": "MG Road metro station",
+   "parts_phrase": "ஹெட்லைட் மற்றும் டயர்",
+   "parts": [
+    "headlight",
+    "tyre"
+   ],
+   "third_party": true,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "te-14",
+   "lang": "te",
+   "style": "latin",
+   "policy": "RVA56820525",
+   "vehicle": "UP88UG2797",
+   "datetime": {
+    "template": "ఈరోజు ఉదయం {h12}:{mm} గంటలకు",
+    "day": 0,
+    "hour": 10,
+    "minute": 40
+   },
+   "location": "Salt Lake bypass",
+   "parts_phrase": "బంపర్ మరియు అద్దం",
+   "parts": [
+    "bumper",
+    "windshield"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "hi-15",
+   "lang": "hi",
+   "style": "deva",
+   "policy": "QX2105218",
+   "vehicle": "TS36CK6154",
+   "datetime": {
+    "template": "kal raat {h12}:{mm} baje",
+    "day": 1,
+    "hour": 21,
+    "minute": 15
+   },
+   "location": "Andheri east station road",
+   "parts_phrase": "bike ka mudguard aur headlight",
+   "parts": [
+    "mudguard",
+    "headlight"
+   ],
+   "third_party": true,
+   "tp_vehicle": "",
+   "injury": true
+  },
+  {
+   "id": "en-16",
+   "lang": "en",
+   "style": "latin",
+   "policy": "TW45018444",
+   "vehicle": "UP36ZV1044",
+   "datetime": {
+    "template": "yesterday at {h12}:{mm} pm",
+    "day": 1,
+    "hour": 19,
+    "minute": 45
+   },
+   "location": "Patia square",
+   "parts_phrase": "windshield is cracked",
+   "parts": [
+    "windshield"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "kn-17",
+   "lang": "kn",
+   "style": "latin",
+   "policy": "QX5939761",
+   "vehicle": "TS65JN5782",
+   "datetime": {
+    "template": "ಇಂದು ಬೆಳಿಗ್ಗೆ {h12}:{mm} ಗಂಟೆಗೆ",
+    "day": 0,
+    "hour": 6,
+    "minute": 45
+   },
+   "location": "Patia square",
+   "parts_phrase": "ಬಾಗಿಲು ಮತ್ತು ಗಾಜು",
+   "parts": [
+    "door",
+    "windshield"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "ta-18",
+   "lang": "ta",
+   "style": "latin",
+   "policy": "QX6590853",
+   "vehicle": "UP08DF3010",
+   "datetime": {
+    "template": "நேற்று இரவு {h12} மணிக்கு",
+    "day": 1,
+    "hour": 19,
+    "minute": 0
+   },
+   "location": "Indiranagar signal",
+   "parts_phrase": "பம்பர் மற்றும் கதவு",
+   "parts": [
+    "bumper",
+    "door"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "te-19",
+   "lang": "te",
+   "style": "native",
+   "policy": "KMI17190271",
+   "vehicle": "KA08HPH9262",
+   "datetime": {
+    "template": "ఈరోజు ఉదయం {h12}:{mm} గంటలకు",
+    "day": 0,
+    "hour": 9,
+    "minute": 0
+   },
+   "location": "Hosur Road flyover",
+   "parts_phrase": "హెడ్‌లైట్ మరియు తలుపు",
+   "parts": [
+    "headlight",
+    "door"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "hi-20",
+   "lang": "hi",
+   "style": "deva",
+   "policy": "RVA2300487",
+   "vehicle": "KL34EX2465",
+   "datetime": {
+    "template": "kal raat {h12}:{mm} baje",
+    "day": 1,
+    "hour": 23,
+    "minute": 0
+   },
+   "location": "Patia square",
+   "parts_phrase": "darwaza aur side mirror",
+   "parts": [
+    "door",
+    "side mirror"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "en-21",
+   "lang": "en",
+   "style": "latin",
+   "policy": "ZT037038",
+   "vehicle": "DL96ZM4809",
+   "datetime": {
+    "template": "yesterday night around {h12}",
+    "day": 1,
+    "hour": 21,
+    "minute": 0
+   },
+   "location": "Patia square",
+   "parts_phrase": "headlight and bonnet",
+   "parts": [
+    "headlight",
+    "bonnet"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "kn-22",
+   "lang": "kn",
+   "style": "native",
+   "policy": "SGI32268236",
+   "vehicle": "KA60CY9679",
+   "datetime": {
+    "template": "ಇಂದು ಬೆಳಿಗ್ಗೆ {h12}:{mm} ಗಂಟೆಗೆ",
+    "day": 0,
+    "hour": 7,
+    "minute": 0
+   },
+   "location": "Patia square",
+   "parts_phrase": "ಬಾಗಿಲು ಮತ್ತು ಗಾಜು",
+   "parts": [
+    "door",
+    "windshield"
+   ],
+   "third_party": true,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "ta-23",
+   "lang": "ta",
+   "style": "native",
+   "policy": "QX21458421",
+   "vehicle": "KA69Z6025",
+   "datetime": {
+    "template": "நேற்று இரவு {h12} மணிக்கு",
+    "day": 1,
+    "hour": 22,
+    "minute": 0
+   },
+   "location": "Salt Lake bypass",
+   "parts_phrase": "ஹெட்லைட் மற்றும் டயர்",
+   "parts": [
+    "headlight",
+    "tyre"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": true
+  },
+  {
+   "id": "te-24",
+   "lang": "te",
+   "style": "native",
+   "policy": "SGI3854222",
+   "vehicle": "HR49RAN8697",
+   "datetime": {
+    "template": "ఈరోజు ఉదయం {h12}:{mm} గంటలకు",
+    "day": 0,
+    "hour": 10,
+    "minute": 15
+   },
+   "location": "Hosur Road flyover",
+   "parts_phrase": "హెడ్‌లైట్ మరియు తలుపు",
+   "parts": [
+    "headlight",
+    "door"
+   ],
+   "third_party": true,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "hi-25",
+   "lang": "hi",
+   "style": "words",
+   "policy": "SGI45911883",
+   "vehicle": "RJ90AXM4013",
+   "datetime": {
+    "template": "parso shaam {h12} baje",
+    "day": 2,
+    "hour": 20,
+    "minute": 0
+   },
+   "location": "Andheri east station road",
+   "parts_phrase": "darwaza aur side mirror",
+   "parts": [
+    "door",
+    "side mirror"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "en-26",
+   "lang": "en",
+   "style": "nato",
+   "policy": "HLP80258220",
+   "vehicle": "MH66ZX1032",
+   "datetime": {
+    "template": "today around {h12} in the morning",
+    "day": 0,
+    "hour": 6,
+    "minute": 0
+   },
+   "location": "Hosur Road flyover",
+   "parts_phrase": "headlight and bonnet",
+   "parts": [
+    "headlight",
+    "bonnet"
+   ],
+   "third_party": true,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "kn-27",
+   "lang": "kn",
+   "style": "latin",
+   "policy": "PVT8025500",
+   "vehicle": "GJ56MB1404",
+   "datetime": {
+    "template": "ಇಂದು ಬೆಳಿಗ್ಗೆ {h12}:{mm} ಗಂಟೆಗೆ",
+    "day": 0,
+    "hour": 6,
+    "minute": 45
+   },
+   "location": "MG Road metro station",
+   "parts_phrase": "ಬಂಪರ್ ಮತ್ತು ಹೆಡ್‌ಲೈಟ್",
+   "parts": [
+    "bumper",
+    "headlight"
+   ],
+   "third_party": true,
+   "tp_vehicle": "GJ16TH6876",
+   "injury": false
+  },
+  {
+   "id": "ta-28",
+   "lang": "ta",
+   "style": "latin",
+   "policy": "PVT25414000",
+   "vehicle": "AP59DWE7464",
+   "datetime": {
+    "template": "இன்று காலை {h12}:{mm} மணிக்கு",
+    "day": 0,
+    "hour": 6,
+    "minute": 0
+   },
+   "location": "Jubilee Hills checkpost",
+   "parts_phrase": "பம்பர் மற்றும் கதவு",
+   "parts": [
+    "bumper",
+    "door"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "te-29",
+   "lang": "te",
+   "style": "latin",
+   "policy": "PVT8025500",
+   "vehicle": "GJ56MB1404",
+   "datetime": {
+    "template": "ఈరోజు ఉదయం {h12}:{mm} గంటలకు",
+    "day": 0,
+    "hour": 10,
+    "minute": 40
+   },
+   "location": "Andheri east station road",
+   "parts_phrase": "హెడ్‌లైట్ మరియు తలుపు",
+   "parts": [
+    "headlight",
+    "door"
+   ],
+   "third_party": true,
+   "tp_vehicle": "TN60Z6710",
+   "injury": false
+  },
+  {
+   "id": "hi-30",
+   "lang": "hi",
+   "style": "roman_hi",
+   "policy": "PVT25414000",
+   "vehicle": "AP59DWE7464",
+   "datetime": {
+    "template": "parso shaam {h12} baje",
+    "day": 2,
+    "hour": 20,
+    "minute": 0
+   },
+   "location": "Andheri east station road",
+   "parts_phrase": "bike ka mudguard aur headlight",
+   "parts": [
+    "mudguard",
+    "headlight"
+   ],
+   "third_party": true,
+   "tp_vehicle": "MH41RJ3381",
+   "injury": false
+  },
+  {
+   "id": "en-31",
+   "lang": "en",
+   "style": "latin",
+   "policy": "MOT1682771",
+   "vehicle": "AP98ZP5628",
+   "datetime": {
+    "template": "yesterday at {h12}:{mm} pm",
+    "day": 1,
+    "hour": 23,
+    "minute": 0
+   },
+   "location": "Andheri east station road",
+   "parts_phrase": "headlight and bonnet",
+   "parts": [
+    "headlight",
+    "bonnet"
+   ],
+   "third_party": true,
+   "tp_vehicle": "UP92YP6518",
+   "injury": true
+  },
+  {
+   "id": "kn-32",
+   "lang": "kn",
+   "style": "latin",
+   "policy": "RVA88365506",
+   "vehicle": "DL02UZ5131",
+   "datetime": {
+    "template": "ನಿನ್ನೆ ರಾತ್ರಿ {h12} ಗಂಟೆಗೆ",
+    "day": 1,
+    "hour": 21,
+    "minute": 0
+   },
+   "location": "Sector 18 market",
+   "parts_phrase": "ಬಾಗಿಲು ಮತ್ತು ಗಾಜು",
+   "parts": [
+    "door",
+    "windshield"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "ta-33",
+   "lang": "ta",
+   "style": "native",
+   "policy": "SGI94567248",
+   "vehicle": "OD82LM2672",
+   "datetime": {
+    "template": "நேற்று இரவு {h12} மணிக்கு",
+    "day": 1,
+    "hour": 21,
+    "minute": 0
+   },
+   "location": "Sector 18 market",
+   "parts_phrase": "ஹெட்லைட் மற்றும் டயர்",
+   "parts": [
+    "headlight",
+    "tyre"
+   ],
+   "third_party": true,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "te-34",
+   "lang": "te",
+   "style": "native",
+   "policy": "TW0199928",
+   "vehicle": "MP43NJX1094",
+   "datetime": {
+    "template": "నిన్న రాత్రి {h12} గంటలకు",
+    "day": 1,
+    "hour": 23,
+    "minute": 0
+   },
+   "location": "Patia square",
+   "parts_phrase": "బంపర్ మరియు అద్దం",
+   "parts": [
+    "bumper",
+    "windshield"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "hi-35",
+   "lang": "hi",
+   "style": "roman_hi",
+   "policy": "HLP24196898",
+   "vehicle": "DL14J7873",
+   "datetime": {
+    "template": "kal raat {h12} baje",
+    "day": 1,
+    "hour": 20,
+    "minute": 0
+   },
+   "location": "Sector 18 market",
+   "parts_phrase": "darwaza aur side mirror",
+   "parts": [
+    "door",
+    "side mirror"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "en-36",
+   "lang": "en",
+   "style": "latin",
+   "policy": "SGI2428963",
+   "vehicle": "DL10TA3043",
+   "datetime": {
+    "template": "today around {h12} in the morning",
+    "day": 0,
+    "hour": 10,
+    "minute": 0
+   },
+   "location": "Jubilee Hills checkpost",
+   "parts_phrase": "headlight and bonnet",
+   "parts": [
+    "headlight",
+    "bonnet"
+   ],
+   "third_party": true,
+   "tp_vehicle": "GJ18S6999",
+   "injury": false
+  },
+  {
+   "id": "kn-37",
+   "lang": "kn",
+   "style": "latin",
+   "policy": "HLP4864390",
+   "vehicle": "KL09XY9338",
+   "datetime": {
+    "template": "ಇಂದು ಬೆಳಿಗ್ಗೆ {h12}:{mm} ಗಂಟೆಗೆ",
+    "day": 0,
+    "hour": 9,
+    "minute": 40
+   },
+   "location": "Sector 18 market",
+   "parts_phrase": "ಬಂಪರ್ ಮತ್ತು ಹೆಡ್‌ಲೈಟ್",
+   "parts": [
+    "bumper",
+    "headlight"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "ta-38",
+   "lang": "ta",
+   "style": "latin",
+   "policy": "MOT76186746",
+   "vehicle": "WB96DR4020",
+   "datetime": {
+    "template": "நேற்று இரவு {h12} மணிக்கு",
+    "day": 1,
+    "hour": 23,
+    "minute": 0
+   },
+   "location": "MG Road metro station",
+   "parts_phrase": "பம்பர் மற்றும் கதவு",
+   "parts": [
+    "bumper",
+    "door"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "te-39",
+   "lang": "te",
+   "style": "native",
+   "policy": "QX3368828",
+   "vehicle": "TN35SE6337",
+   "datetime": {
+    "template": "ఈరోజు ఉదయం {h12}:{mm} గంటలకు",
+    "day": 0,
+    "hour": 11,
+    "minute": 30
+   },
+   "location": "Hosur Road flyover",
+   "parts_phrase": "బంపర్ మరియు అద్దం",
+   "parts": [
+    "bumper",
+    "windshield"
+   ],
+   "third_party": true,
+   "tp_vehicle": "WB08BJ5904",
+   "injury": false
+  },
+  {
+   "id": "hi-40",
+   "lang": "hi",
+   "style": "latin",
+   "policy": "KMI0771082",
+   "vehicle": "WB41BX1595",
+   "datetime": {
+    "template": "aaj subah {h12} baje",
+    "day": 0,
+    "hour": 7,
+    "minute": 0
+   },
+   "location": "Hosur Road flyover",
+   "parts_phrase": "aage ka bumper toot gaya",
+   "parts": [
+    "front bumper"
+   ],
+   "third_party": true,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "en-41",
+   "lang": "en",
+   "style": "nato",
+   "policy": "QX3858176",
+   "vehicle": "DL42Z9326",
+   "datetime": {
+    "template": "yesterday at {h12}:{mm} pm",
+    "day": 1,
+    "hour": 22,
+    "minute": 0
+   },
+   "location": "Jubilee Hills checkpost",
+   "parts_phrase": "the front bumper and the left door",
+   "parts": [
+    "front bumper",
+    "door"
+   ],
+   "third_party": true,
+   "tp_vehicle": "KA21GC7927",
+   "injury": false
+  },
+  {
+   "id": "kn-42",
+   "lang": "kn",
+   "style": "native",
+   "policy": "TW86427026",
+   "vehicle": "KA83UY5016",
+   "datetime": {
+    "template": "ನಿನ್ನೆ ರಾತ್ರಿ {h12} ಗಂಟೆಗೆ",
+    "day": 1,
+    "hour": 20,
+    "minute": 0
+   },
+   "location": "Salt Lake bypass",
+   "parts_phrase": "ಬಾಗಿಲು ಮತ್ತು ಗಾಜು",
+   "parts": [
+    "door",
+    "windshield"
+   ],
+   "third_party": true,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "ta-43",
+   "lang": "ta",
+   "style": "latin",
+   "policy": "TW8909635",
+   "vehicle": "TN90ZEP2674",
+   "datetime": {
+    "template": "நேற்று இரவு {h12} மணிக்கு",
+    "day": 1,
+    "hour": 21,
+    "minute": 0
+   },
+   "location": "MG Road metro station",
+   "parts_phrase": "ஹெட்லைட் மற்றும் டயர்",
+   "parts": [
+    "headlight",
+    "tyre"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "te-44",
+   "lang": "te",
+   "style": "native",
+   "policy": "MOT8149534",
+   "vehicle": "MH25RS2821",
+   "datetime": {
+    "template": "నిన్న రాత్రి {h12} గంటలకు",
+    "day": 1,
+    "hour": 19,
+    "minute": 0
+   },
+   "location": "MG Road metro station",
+   "parts_phrase": "హెడ్‌లైట్ మరియు తలుపు",
+   "parts": [
+    "headlight",
+    "door"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "hi-45",
+   "lang": "hi",
+   "style": "roman_hi",
+   "policy": "HLP0824456",
+   "vehicle": "KA62RJ6802",
+   "datetime": {
+    "template": "parso shaam {h12} baje",
+    "day": 2,
+    "hour": 20,
+    "minute": 0
+   },
+   "location": "Patia square",
+   "parts_phrase": "bike ka mudguard aur headlight",
+   "parts": [
+    "mudguard",
+    "headlight"
+   ],
+   "third_party": false,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "en-46",
+   "lang": "en",
+   "style": "latin",
+   "policy": "QX85417758",
+   "vehicle": "UP68J5862",
+   "datetime": {
+    "template": "yesterday at {h12}:{mm} pm",
+    "day": 1,
+    "hour": 19,
+    "minute": 40
+   },
+   "location": "Koramangala water tank",
+   "parts_phrase": "the front bumper and the left door",
+   "parts": [
+    "front bumper",
+    "door"
+   ],
+   "third_party": true,
+   "tp_vehicle": "WB59SU1359",
+   "injury": false
+  },
+  {
+   "id": "kn-47",
+   "lang": "kn",
+   "style": "latin",
+   "policy": "PVT55190426",
+   "vehicle": "OD02AB1234",
+   "datetime": {
+    "template": "ನಿನ್ನೆ ರಾತ್ರಿ {h12} ಗಂಟೆಗೆ",
+    "day": 1,
+    "hour": 22,
+    "minute": 0
+   },
+   "location": "Indiranagar signal",
+   "parts_phrase": "ಬಂಪರ್ ಮತ್ತು ಹೆಡ್‌ಲೈಟ್",
+   "parts": [
+    "bumper",
+    "headlight"
+   ],
+   "third_party": true,
+   "tp_vehicle": "",
+   "injury": false
+  },
+  {
+   "id": "ta-48",
+   "lang": "ta",
+   "style": "latin",
+   "policy": "TW6951522",
+   "vehicle": "GJ81LB0185",
+   "datetime": {
+    "template": "நேற்று இரவு {h12} மணிக்கு",
+    "day": 1,
+    "hour": 21,
+    "minute": 0
+   },
+   "location": "Anna Nagar roundabout",
+   "parts_phrase": "பம்பர் மற்றும் கதவு",
+   "parts": [
+    "bumper",
+    "door"
+   ],
+   "third_party": true,
+   "tp_vehicle": "GJ89N4906",
+   "injury": false
+  },
+  {
+   "id": "te-49",
+   "lang": "te",
+   "style": "native",
+   "policy": "RVA739273",
+   "vehicle": "MH76VN8910",
+   "datetime": {
+    "template": "నిన్న రాత్రి {h12} గంటలకు",
+    "day": 1,
+    "hour": 22,
+    "minute": 0
+   },
+   "location": "Salt Lake bypass",
+   "parts_phrase": "బంపర్ మరియు అద్దం",
+   "parts": [
+    "bumper",
+    "windshield"
+   ],
+   "third_party": true,
+   "tp_vehicle": "DL38T6142",
+   "injury": false
+  }
+ ]
+}

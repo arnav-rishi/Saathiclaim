@@ -1,0 +1,15 @@
+.env
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+tests
+eval
+tools
+data/claims.db*
+data/synthetic
+data/adaption
+data/shadow_injury.jsonl
+*.md
+*.pdf
+scratch_smoke.pcm

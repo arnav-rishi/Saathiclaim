@@ -1,0 +1,21 @@
+# Render blueprint (one option; any HTTPS host with WebSocket support works: Railway, Fly.io, a VM behind Caddy).
+services:
+  - type: web
+    name: claimvoice
+    runtime: docker
+    plan: starter
+    region: singapore
+    healthCheckPath: /healthz
+    envVars:
+      - key: GNANI_API_KEY
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ALLOWED_ORIGINS
+        sync: false        # e.g. https://claimvoice.onrender.com
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: STT_FORMAT
+        value: codemix
+      - key: TTS_VOICE
+        value: Shivani

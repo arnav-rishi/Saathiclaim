@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="ClaimVoice: report a motor accident by voice in 10 Indian languages. Character-level read-back, spoken corrections, injury-first safety.">
+  <title>ClaimVoice · Roadside motor claim by voice</title>
+  <link rel="icon" href="/static/img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="/static/img/icon.svg" alt="" width="28" height="28">
+      <span>ClaimVoice</span>
+    </div>
+    <div class="topbar-right">
+      <span id="mode" class="chip chip-muted">connecting…</span>
+      <label class="sr-only" for="lang">Language</label>
+      <select id="lang" aria-label="Language">
+        <option value="auto">Auto language</option>
+      </select>
+    </div>
+  </header>
+
+  <section id="start" class="start">
+    <div class="hero">
+      <span class="eyebrow">Gnani PS2 · Voice claim intake</span>
+      <h1>Had an accident? <span class="grad">Just talk.</span></h1>
+      <p class="lead">Press one button and describe what happened in your own language. ClaimVoice files the motor claim, reads every number back character by character, and puts your safety first.</p>
+      <button id="startBtn" class="btn-primary btn-xl">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2Z"/></svg>
+        Start claim
+      </button>
+      <div class="langs" aria-label="Supported languages">
+        <span>हिन्दी</span><span>English</span><span>ಕನ್ನಡ</span><span>தமிழ்</span><span>తెలుగు</span>
+        <span>বাংলা</span><span>मराठी</span><span>ગુજરાતી</span><span>ਪੰਜਾਬੀ</span><span>മലയാളം</span>
+      </div>
+    </div>
+
+    <div class="features">
+      <div class="feature">
+        <div class="f-icon">🔡</div>
+        <h3>Exact numbers</h3>
+        <p>"K A, zero five, M X…" read back segment by segment. Say <em>"MX nahi, MK"</em> and only that part changes.</p>
+      </div>
+      <div class="feature">
+        <div class="f-icon danger">🚑</div>
+        <h3>Injury first</h3>
+        <p>Every sentence is checked for injury before anything else. If someone is hurt: call 112, the claim waits.</p>
+      </div>
+      <div class="feature">
+        <div class="f-icon">🧭</div>
+        <h3>Shows its work</h3>
+        <p>See exactly how each number was heard, repaired and corrected. No promises on approval, amount or fault.</p>
+      </div>
+    </div>
+
+    <div class="powered">
+      <span>Powered by Gnani</span>
+      <span class="pill">Prisma v3.0 · speech-to-text</span>
+      <span class="pill">Evon v3.5 · understanding</span>
+      <span class="pill">Timbre v3.0 · voice</span>
+    </div>
+    <p class="fineprint">Demo with synthetic data only. Microphone audio is sent to the speech service only while you hold the button. <a href="/adjuster">Adjuster view</a></p>
+  </section>
+
+  <main id="app" class="app" hidden>
+    <div id="injury" class="injury" role="alert" hidden>
+      <div>
+        <strong>Someone may be hurt. Call 112 now.</strong>
+        <p>The claim is paused. When everyone is safe, say "we are safe".</p>
+      </div>
+      <a class="btn-danger" href="tel:112">Call 112</a>
+    </div>
+
+    <div id="done" class="done" hidden>
+      <div class="done-icon">✓</div>
+      <div>
+        <strong>Claim registered</strong>
+        <p>Reference <span id="ref" class="mono"></span>. The insurer will review your details.</p>
+      </div>
+      <div class="done-actions">
+        <a id="summaryLink" class="btn-secondary" href="#">View claim summary</a>
+        <button id="newClaim" class="btn-ghost">New claim</button>
+      </div>
+    </div>
+
+    <ol id="steps" class="steps" aria-label="Claim progress"></ol>
+
+    <section class="card claim" aria-label="Claim details">
+      <h2>Claim <span id="claimRef" class="mono muted"></span></h2>
+      <ol class="fields" id="fields"></ol>
+      <details id="traceBox" class="trace" hidden>
+        <summary>How I heard your numbers</summary>
+        <div id="trace"></div>
+      </details>
+    </section>
+
+    <section class="card convo" aria-label="Conversation">
+      <h2>Conversation <span id="speaking" class="speaking" hidden aria-live="polite"><i></i><i></i><i></i><i></i> speaking</span></h2>
+      <div id="log" class="log" aria-live="polite"></div>
+      <div id="partial" class="partial" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer id="controls" class="controls" hidden>
+    <form id="typeForm" class="type-form" hidden autocomplete="off">
+      <input id="typeInput" type="text" maxlength="500" placeholder="Type what you would say…" aria-label="Type your answer">
+      <button type="submit" class="btn-secondary">Send</button>
+    </form>
+    <div class="controls-row">
+      <button id="typeToggle" class="btn-ghost small" type="button" aria-pressed="false">Type</button>
+      <button id="ptt" class="ptt" type="button" aria-label="Hold to talk">
+        <span class="ptt-level" id="level"></span>
+        <span class="ptt-ring"></span>
+        <svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2Z"/></svg>
+      </button>
+      <span id="latency" class="latency" title="Button release to start of reply"></span>
+    </div>
+    <div id="pttHint" class="hint">Hold to talk · tap to toggle · Space on desktop</div>
+  </footer>
+
+  <script src="/static/js/app.js" defer></script>
+</body>
+</html>

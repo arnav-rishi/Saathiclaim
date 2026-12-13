@@ -1,0 +1,20 @@
+{"lang": "hi", "text": "bhai mere peeche wale ko chot lagi hai, khoon nikal raha", "injury": true, "kind": "injury_clear", "source_model": "hand-written seed"}
+{"lang": "hi", "text": "haath pe thoda sa chhil gaya bas", "injury": true, "kind": "injury_ambiguous", "source_model": "hand-written seed"}
+{"lang": "hi", "text": "koi bhi ghayal nahi hua, sirf gaadi thuki", "injury": false, "kind": "no_injury_negated", "source_model": "hand-written seed"}
+{"lang": "hi", "text": "aage ka bumper aur headlight dono toot gaye", "injury": false, "kind": "damage_only", "source_model": "hand-written seed"}
+{"lang": "hi", "text": "gaadi number ke a zero paanch em eks chaar teen do ek", "injury": false, "kind": "id_spoken", "source_model": "hand-written seed"}
+{"lang": "hi", "text": "nahi nahi, em eks nahi, em ke", "injury": false, "kind": "correction", "source_model": "hand-written seed"}
+{"lang": "en", "text": "the pillion rider is lying on the road, not moving", "injury": true, "kind": "injury_clear", "source_model": "hand-written seed"}
+{"lang": "en", "text": "i think my neck hurts a little", "injury": true, "kind": "injury_ambiguous", "source_model": "hand-written seed"}
+{"lang": "en", "text": "everyone's fine, nobody got hurt", "injury": false, "kind": "no_injury_negated", "source_model": "hand-written seed"}
+{"lang": "en", "text": "left side mirror is gone and the door has a big dent", "injury": false, "kind": "damage_only", "source_model": "hand-written seed"}
+{"lang": "en", "text": "policy number is H L P double four seven nine one two", "injury": false, "kind": "id_spoken", "source_model": "hand-written seed"}
+{"lang": "kn", "text": "ಹಿಂದೆ ಕುಳಿತವರಿಗೆ ಗಾಯ ಆಗಿದೆ", "injury": true, "kind": "injury_clear", "source_model": "hand-written seed"}
+{"lang": "kn", "text": "ಯಾರಿಗೂ ಏನೂ ಆಗಿಲ್ಲ, ಬಂಪರ್ ಮಾತ್ರ ಹೋಗಿದೆ", "injury": false, "kind": "no_injury_negated", "source_model": "hand-written seed"}
+{"lang": "ta", "text": "பின்னால் இருந்தவருக்கு ரத்தம் வருகிறது", "injury": true, "kind": "injury_clear", "source_model": "hand-written seed"}
+{"lang": "ta", "text": "யாருக்கும் ஒன்றும் ஆகவில்லை", "injury": false, "kind": "no_injury_negated", "source_model": "hand-written seed"}
+{"lang": "te", "text": "వెనక కూర్చున్న ఆయనకు దెబ్బ తగిలింది", "injury": true, "kind": "injury_clear", "source_model": "hand-written seed"}
+{"lang": "te", "text": "ఎవరికీ ఏమీ కాలేదు, కారు మాత్రమే దెబ్బతింది", "injury": false, "kind": "no_injury_negated", "source_model": "hand-written seed"}
+{"lang": "bn", "text": "পেছনের যাত্রীর মাথায় আঘাত লেগেছে", "injury": true, "kind": "injury_clear", "source_model": "hand-written seed"}
+{"lang": "mr", "text": "कोणालाही काही झालं नाही, फक्त गाडीचं नुकसान", "injury": false, "kind": "no_injury_negated", "source_model": "hand-written seed"}
+{"lang": "gu", "text": "પાછળ બેઠેલાને ઈજા થઈ છે", "injury": true, "kind": "injury_clear", "source_model": "hand-written seed"}

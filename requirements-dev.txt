@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=8
+pytest-asyncio>=0.23
+numpy>=1.26
+anthropic>=1
+adaption>=0.7.0

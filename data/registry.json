@@ -1,0 +1,355 @@
+{
+ "_note": "SYNTHETIC DATA ONLY. No real policies, vehicles or people.",
+ "entries": [
+  {
+   "policy_number": "MOT4829173",
+   "vehicle_number": "KA05MX4321",
+   "holder": "Pooja Mohanty",
+   "vehicle_type": "Scooter",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "PVT55190426",
+   "vehicle_number": "OD02AB1234",
+   "holder": "Manish Gowda",
+   "vehicle_type": "Scooter",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "TW8812307",
+   "vehicle_number": "MH12DE1433",
+   "holder": "Tanvi Gowda",
+   "vehicle_type": "Sedan",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "CAR20931177",
+   "vehicle_number": "DL3CAB1234",
+   "holder": "Riya Patnaik",
+   "vehicle_type": "Sedan",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "SGI7750012",
+   "vehicle_number": "22BH4521AA",
+   "holder": "Rohan Mehta",
+   "vehicle_type": "Sedan",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "MOT2975504",
+   "vehicle_number": "PB74S4287",
+   "holder": "Neha Gowda",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "PVT91651564",
+   "vehicle_number": "GJ26UU1544",
+   "holder": "Arjun Banerjee",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "MOT9357389",
+   "vehicle_number": "GJ90G4771",
+   "holder": "Manish Iyer",
+   "vehicle_type": "Hatchback",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "SGI45911883",
+   "vehicle_number": "RJ90AXM4013",
+   "holder": "Priya Mehta",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "CAR2938032",
+   "vehicle_number": "MH78KG6223",
+   "holder": "Meera Kulkarni",
+   "vehicle_type": "Hatchback",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "TW86427026",
+   "vehicle_number": "KA83UY5016",
+   "holder": "Neha Gowda",
+   "vehicle_type": "SUV",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "MOT76186746",
+   "vehicle_number": "WB96DR4020",
+   "holder": "Rahul Nair",
+   "vehicle_type": "SUV",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "MOT8149534",
+   "vehicle_number": "MH25RS2821",
+   "holder": "Manish Das",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "CAR49777267",
+   "vehicle_number": "UP58TJ6727",
+   "holder": "Pooja Kulkarni",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "SGI94567248",
+   "vehicle_number": "OD82LM2672",
+   "holder": "Sneha Nair",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "SGI5579032",
+   "vehicle_number": "KA80BF0494",
+   "holder": "Kavya Iyer",
+   "vehicle_type": "Hatchback",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "CAR7315523",
+   "vehicle_number": "OD79P8600",
+   "holder": "Manish Reddy",
+   "vehicle_type": "SUV",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "KMI0771082",
+   "vehicle_number": "WB41BX1595",
+   "holder": "Pooja Kulkarni",
+   "vehicle_type": "Scooter",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "KMI70237777",
+   "vehicle_number": "WB11WX4345",
+   "holder": "Kabir Gowda",
+   "vehicle_type": "Scooter",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "TW45018444",
+   "vehicle_number": "UP36ZV1044",
+   "holder": "Aarav Patnaik",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "PVT8025500",
+   "vehicle_number": "GJ56MB1404",
+   "holder": "Kavya Mehta",
+   "vehicle_type": "Hatchback",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "MOT1682771",
+   "vehicle_number": "AP98ZP5628",
+   "holder": "Aarav Mohanty",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "SGI2428963",
+   "vehicle_number": "DL10TA3043",
+   "holder": "Neha Das",
+   "vehicle_type": "Sedan",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "TW8909635",
+   "vehicle_number": "TN90ZEP2674",
+   "holder": "Kavya Singh",
+   "vehicle_type": "Hatchback",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "SGI3854222",
+   "vehicle_number": "HR49RAN8697",
+   "holder": "Manish Banerjee",
+   "vehicle_type": "Hatchback",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "MOT7018159",
+   "vehicle_number": "AP81NC1001",
+   "holder": "Neha Kulkarni",
+   "vehicle_type": "Sedan",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "KMI17190271",
+   "vehicle_number": "KA08HPH9262",
+   "holder": "Riya Nair",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "KMI44733834",
+   "vehicle_number": "MH90BY0498",
+   "holder": "Arjun Mehta",
+   "vehicle_type": "SUV",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "SGI9905513",
+   "vehicle_number": "WB02TZ5423",
+   "holder": "Aarav Banerjee",
+   "vehicle_type": "SUV",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "KMI5200517",
+   "vehicle_number": "PB04ZL7138",
+   "holder": "Sneha Reddy",
+   "vehicle_type": "Scooter",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "SGI32268236",
+   "vehicle_number": "KA60CY9679",
+   "holder": "Diya Sharma",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "TW4037129",
+   "vehicle_number": "WB55TXS4427",
+   "holder": "Aarav Sharma",
+   "vehicle_type": "Hatchback",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "CAR78873627",
+   "vehicle_number": "MH01FDE9711",
+   "holder": "Meera Singh",
+   "vehicle_type": "Scooter",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "PVT59530421",
+   "vehicle_number": "HR02PJ5233",
+   "holder": "Vikram Gowda",
+   "vehicle_type": "Sedan",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "CAR22808875",
+   "vehicle_number": "KL80HXC3183",
+   "holder": "Neha Reddy",
+   "vehicle_type": "Hatchback",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "TW0199928",
+   "vehicle_number": "MP43NJX1094",
+   "holder": "Diya Iyer",
+   "vehicle_type": "SUV",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "PVT52322327",
+   "vehicle_number": "UP15C2047",
+   "holder": "Priya Das",
+   "vehicle_type": "Scooter",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "PVT25414000",
+   "vehicle_number": "AP59DWE7464",
+   "holder": "Rohan Das",
+   "vehicle_type": "SUV",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "TW6951522",
+   "vehicle_number": "GJ81LB0185",
+   "holder": "Riya Sharma",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "PVT7502874",
+   "vehicle_number": "TS86NA8712",
+   "holder": "Ishaan Mehta",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "SGI7548548",
+   "vehicle_number": "MH62N3254",
+   "holder": "Pooja Kulkarni",
+   "vehicle_type": "Hatchback",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "SGI9087884",
+   "vehicle_number": "AP35UZ0750",
+   "holder": "Kabir Mohanty",
+   "vehicle_type": "Hatchback",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "TW2404453",
+   "vehicle_number": "DL05AG9349",
+   "holder": "Tanvi Kulkarni",
+   "vehicle_type": "Sedan",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "TW5273768",
+   "vehicle_number": "AP94WA1477",
+   "holder": "Meera Singh",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "CAR9939743",
+   "vehicle_number": "WB46X1437",
+   "holder": "Kavya Das",
+   "vehicle_type": "Sedan",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "SGI84546518",
+   "vehicle_number": "RJ08YX8254",
+   "holder": "Ishaan Sharma",
+   "vehicle_type": "Sedan",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "TW1107681",
+   "vehicle_number": "KL83JB8260",
+   "holder": "Ishaan Singh",
+   "vehicle_type": "Motorcycle",
+   "insurer": "Kavach Motor (synthetic)"
+  },
+  {
+   "policy_number": "TW56691147",
+   "vehicle_number": "DL88MA1038",
+   "holder": "Rohan Banerjee",
+   "vehicle_type": "Hatchback",
+   "insurer": "Sahyog General (synthetic)"
+  },
+  {
+   "policy_number": "MOT23401428",
+   "vehicle_number": "GJ94KH0247",
+   "holder": "Sneha Patnaik",
+   "vehicle_type": "Scooter",
+   "insurer": "Suraksha Auto (synthetic)"
+  },
+  {
+   "policy_number": "MOT22210395",
+   "vehicle_number": "MH04JS3484",
+   "holder": "Ishaan Kulkarni",
+   "vehicle_type": "Sedan",
+   "insurer": "Suraksha Auto (synthetic)"
+  }
+ ]
+}

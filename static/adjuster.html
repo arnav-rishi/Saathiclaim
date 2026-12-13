@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClaimVoice · Adjuster review</title>
+  <link rel="icon" href="/static/img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><img src="/static/img/icon.svg" alt="" width="28" height="28"><span>ClaimVoice · Adjuster</span></div>
+    <div class="topbar-right"><a class="btn-ghost small" href="/">New claim</a></div>
+  </header>
+  <main class="adj">
+    <form id="login" class="adj-bar" autocomplete="off">
+      <div>
+        <h1 class="adj-title">Claims for human review</h1>
+        <p class="muted adj-sub">ClaimVoice collects and verifies the facts. Approval, amount and fault are decided here, by a person.</p>
+      </div>
+      <div class="adj-login">
+        <input id="token" type="password" placeholder="Admin token" aria-label="Admin token">
+        <button class="btn-secondary" type="submit">Load</button>
+      </div>
+    </form>
+    <p id="msg" class="muted"></p>
+    <div id="stats" class="stats" hidden></div>
+    <div class="tbl-wrap"><table id="tbl" class="tbl" hidden>
+      <thead><tr><th>Ref</th><th>Status</th><th>Lang</th><th>Policy</th><th>Vehicle</th><th>When</th><th>Where</th><th>Damage</th><th>Other vehicle</th><th>Checks</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <section id="drawer" class="card drawer" hidden></section>
+  </main>
+  <script src="/static/js/adjuster.js" defer></script>
+</body>
+</html>

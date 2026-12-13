@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/claims.db*
+data/tts_cache/
+eval/audio/
+eval/runs/
+data/synthetic/*.jsonl
+!data/synthetic/sample.jsonl
+.DS_Store
+scratch_smoke.pcm
+data/shadow_injury.jsonl
+data/adaption/
+eval/results_audio.md

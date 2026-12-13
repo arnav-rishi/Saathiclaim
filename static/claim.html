@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClaimVoice · Claim summary</title>
+  <link rel="icon" href="/static/img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><img src="/static/img/icon.svg" alt="" width="28" height="28"><span>ClaimVoice</span></div>
+    <div class="topbar-right noprint">
+      <button id="print" class="btn-ghost small" type="button">Print</button>
+      <a class="btn-ghost small" href="/">New claim</a>
+    </div>
+  </header>
+  <main class="summary">
+    <h1>Claim summary <span id="ref" class="mono muted"></span></h1>
+    <p id="status"></p>
+    <table id="table" aria-label="Claim fields"></table>
+    <h2>Conversation transcript</h2>
+    <div id="transcript" class="log"></div>
+    <h2>Claim record (JSON)</h2>
+    <pre id="json"></pre>
+    <p class="muted">Synthetic demo data. This record is reviewed by the insurer; ClaimVoice does not decide approval, amount or fault.</p>
+  </main>
+  <script src="/static/js/claim.js" defer></script>
+</body>
+</html>
