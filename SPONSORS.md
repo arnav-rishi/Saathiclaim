@@ -55,7 +55,7 @@ Hardening already in place:
 - Rate limits, frame/turn/text/session size caps, and a per-IP concurrency cap.
 - No OpenAPI or docs endpoints, PII-redacting logs, and a non-root container.
 
-Steps: deployed to https://claimvoice-nwyb.onrender.com → scanned with ArgosX (https://getargosx.com/events/hackodisha-6) → fixed each finding one at a time with a regression test → redeployed → rescanned.
+Steps: deployed to https://saathi-claim-5p8a.onrender.com → scanned with ArgosX (https://getargosx.com/events/hackodisha-6) → fixed each finding one at a time with a regression test → redeployed → rescanned.
 
 | | score | notes |
 |---|---|---|
@@ -70,6 +70,12 @@ Connect the GitHub repo at https://graphify.com and use the graph or wiki with t
 - Graph screenshot: `docs/img/graphify_graph.png`
 - One flagged change: _e.g. "dialogue/engine.py depends on nlu/corrections.py; changing locate_q affects confirm flow"_
 
-## Teamski, Fueler, Livefolio, ResumeFit
+## Teamski: shared team agent
 
-Team agent for planning and repo review (Teamski), and portfolio or resume entries after submission. Add links here.
+- **What it did:** our Teamski project "Saathi Claim" holds the team's shared AI agent (built-in Qwen 3.8 27B) with the project context loaded: README, SPONSORS and DEMO. We used it to prepare for judging: a rubric-by-rubric self-review against Gnani PS2, a list of likely judge questions with answers, and a pre-submission risk check. Its suggestions fed into DEMO.md and the Devfolio write-up.
+- Screenshot: `docs/img/teamski_agent.png`
+
+## Livefolio: public portfolio
+
+- **What it did:** we created our Livefolio developer portfolio during HackOdisha, to be the public home for Saathi Claim.
+- Link: https://arnav-mishra.livefolio.me/ · Screenshot: `docs/img/livefolio.png`

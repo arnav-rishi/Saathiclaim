@@ -108,7 +108,7 @@ def test_all_content_inside_landmarks(page):
     assert not outside, f"{page}: top-level elements outside any landmark: {outside}"
 
 
-SITE = "https://claimvoice-nwyb.onrender.com"
+SITE = "https://saathi-claim-5p8a.onrender.com"
 
 
 class Head(HTMLParser):

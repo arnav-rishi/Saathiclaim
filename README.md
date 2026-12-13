@@ -4,7 +4,7 @@
 
 Built on Gnani **Prisma v3.0** (streaming STT), **Evon v3.5** (understanding) and **Timbre v3.0** (streaming TTS). No Gnani Agent Builder.
 
-> Live URL: _add after deploy_ · Demo video: _add link_ · All data is synthetic.
+> **Live:** https://saathi-claim-5p8a.onrender.com · **Adjuster view:** /adjuster · **Repo:** https://github.com/arnav-rishi/Saathiclaim · **Demo video:** _add YouTube link_ · All data is synthetic.
 
 ---
 
@@ -19,7 +19,7 @@ Built on Gnani **Prisma v3.0** (streaming STT), **Evon v3.5** (understanding) an
 | **No promises** | System rule + an output **guardrail on every reply** (approval, payout, "not your fault", guarantees … in English, Hindi and South Indian languages). Outcome questions get a neutral "the insurer will review". Tested against every template in all 10 languages. |
 | **Explainability** | "How I heard your numbers" shows every step per ID: what you said → normalized characters → auto-repairs → registry sound-alike suggestion → each voice correction → confirmed. Stored on the claim as `meta.id_trace`. |
 | **Human review** | `/adjuster` (ADMIN_TOKEN): every claim with status, injury flag, registry badges, correction counts, full transcript and ID trace. Saathi Claim gathers facts; a person decides approval, amount and fault. |
-| **Noise** | Browser `noiseSuppression` / `echoCancellation` / `autoGainControl`, 256 ms pre-roll so the first syllable is never clipped, read-back+confirm loop, and a **measured accuracy table** (below). |
+| **Noise** | Browser `noiseSuppression` / `echoCancellation` / `autoGainControl`, 256 ms pre-roll so the first syllable is never clipped, read-back+confirm loop, and measured accuracy tables (below). |
 | **Any supported language** | Prompts in hi, en, kn, ta, te, bn, mr, gu, pa, ml. First utterance auto-detected (`indic-auto`), then locked to `<lang>-IN,en-IN` so English terms survive code-mix. Language picker as manual override. |
 
 ## Measured results
@@ -32,7 +32,7 @@ Built on Gnani **Prisma v3.0** (streaming STT), **Evon v3.5** (understanding) an
 | clean | 50 | **100%** | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 12.0 | 0.0 |
 | noisy | 50 | **100%** | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 12.7 | 0.6 |
 
-Per-language breakdown: [eval/results_text.md](eval/results_text.md). This harness found and fixed 6 real bugs during development (e.g. Telugu "no, no other vehicle" read as *yes*; Hindi "न" matching inside "खून"). It validates the dialogue logic on our own scripts, so treat it as an upper bound; the audio table below is the real-world number.
+Per-language breakdown: [eval/results_text.md](eval/results_text.md). This harness found and fixed 6 real bugs during development (e.g. Telugu "no, no other vehicle" read as *yes*; Hindi "न" matching inside "खून"). It validates the dialogue logic on our own scripts, so treat it as an upper bound; real-voice behaviour is shown in the demo video (below).
 
 ### Injury detection (`python -m eval.run_injury_eval [--evon] [--model]`)
 85 labelled utterances across 10 languages, including negations ("kisi ko chot nahi lagi"), ambiguous phrasing ("shayad chot lagi") and hard negatives ("battery dead ho gayi", "mudguard toot gaya").
@@ -108,7 +108,7 @@ uvicorn app.main:app --reload --ws-max-size 65536      # open http://127.0.0.1:8
 
 | Command | What it does |
 |---|---|
-| `pytest` | 103 unit tests (normalizer, validators, corrections, injury, datetime, guardrail in all languages, full dialogues) |
+| `pytest` | 122 automated tests (normalizer, validators, corrections, injury, datetime, guardrail in all languages, full dialogues) |
 | `python -m tools.smoke_gnani` | Verifies every Gnani contract with your key, plus one Prune request |
 | `python -m tools.pregen_audio` | Pre-generates fixed phrases in all 10 languages into `audio_cache/` (commit it) |
 | `python -m eval.run_text_eval` | Offline accuracy table |
@@ -163,6 +163,6 @@ Every policy number, vehicle number, name and place in this repository (registry
 
 ## Honest limitations
 
-- The text-level 100% runs on our own simulated scripts. The audio table is the number to trust.
+- The text-level 100% runs on our own simulated scripts; real callers in real noise are the next evaluation step.
 - Rules can miss unusual phrasing in the languages without eval scripts. In live mode Evon backs them up.
 - Call sessions are held in memory, so the app runs as one instance with one worker.
