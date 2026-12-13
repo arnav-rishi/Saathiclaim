@@ -92,7 +92,7 @@
     box.hidden = false;
     root.textContent = "";
     Object.entries(trace).forEach(([field, steps]) => {
-      const h = document.createElement("h4"); h.textContent = FIELD_NAME[field] || field; root.appendChild(h);
+      const h = document.createElement("h3"); h.textContent = FIELD_NAME[field] || field; root.appendChild(h);
       const ul = document.createElement("ul"); ul.className = "tsteps";
       steps.forEach((e) => {
         const [label, cls] = T_LABEL[e.step] || [e.step, ""];

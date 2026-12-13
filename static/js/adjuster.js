@@ -79,7 +79,7 @@
     d.appendChild(log);
     const trace = (c.meta && c.meta.id_trace) || {};
     Object.entries(trace).forEach(([f, steps]) => {
-      d.appendChild(el("h4", null, `${f} trace`));
+      d.appendChild(el("h3", null, `${f} trace`));
       const ul = el("ul", "tsteps");
       steps.forEach((e) => ul.appendChild(el("li", null, `${e.step}${e.said ? ` · "${e.said}"` : ""}${e.value ? ` · ${e.value}` : ""}${e.old ? ` · ${e.old} → ${e.new}` : ""}`)));
       d.appendChild(ul);
