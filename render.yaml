@@ -3,7 +3,7 @@ services:
   - type: web
     name: claimvoice
     runtime: docker
-    plan: starter
+    plan: free
     region: singapore
     healthCheckPath: /healthz
     envVars:
