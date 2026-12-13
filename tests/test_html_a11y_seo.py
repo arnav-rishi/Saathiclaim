@@ -106,3 +106,42 @@ def body_children(html: str) -> list[str]:
 def test_all_content_inside_landmarks(page):
     outside = [t for t in body_children((STATIC / page).read_text(encoding="utf-8")) if t not in LANDMARK_TAGS]
     assert not outside, f"{page}: top-level elements outside any landmark: {outside}"
+
+
+SITE = "https://claimvoice-nwyb.onrender.com"
+
+
+class Head(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.meta: dict[str, str] = {}
+        self.canonical: list[str] = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "meta" and (a.get("property") or a.get("name")):
+            self.meta[a.get("property") or a.get("name")] = a.get("content", "")
+        if tag == "link" and a.get("rel") == "canonical":
+            self.canonical.append(a.get("href", ""))
+
+
+def head(page: str) -> Head:
+    h = Head()
+    h.feed((STATIC / page).read_text(encoding="utf-8"))
+    return h
+
+
+@pytest.mark.parametrize("page", PAGES)
+def test_open_graph_tags(page):
+    m = head(page).meta
+    for k in ("og:title", "og:description", "og:image", "og:url", "og:type"):
+        assert m.get(k), f"{page}: missing {k}"
+    assert m["og:image"].startswith("https://"), "og:image must be an absolute https URL"
+    img = STATIC / m["og:image"].split("/static/", 1)[1]
+    assert img.exists() and img.suffix == ".png", f"og:image file missing: {img}"
+
+
+@pytest.mark.parametrize("page,path", [("index.html", "/"), ("claim.html", "/claim"), ("adjuster.html", "/adjuster")])
+def test_canonical_link(page, path):
+    c = head(page).canonical
+    assert c == [SITE + path], f"{page}: canonical should be exactly one link to {SITE + path}, got {c}"
