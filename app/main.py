@@ -1,4 +1,4 @@
-"""ClaimVoice FastAPI app.
+"""Saathi Claim FastAPI app.
 
 Run (dev):  uvicorn app.main:app --reload --ws-max-size 65536
 Run (prod): see Dockerfile (proxy headers on, single worker because sessions are in-memory).
@@ -27,7 +27,7 @@ log = logging.getLogger("claimvoice")
 if settings.secret_key in ("", "change-me"):
     log.warning("SECRET_KEY is not set; using an insecure development key. Set SECRET_KEY before deploying.")
 
-app = FastAPI(title="ClaimVoice", docs_url=None, redoc_url=None, openapi_url=None)
+app = FastAPI(title="Saathi Claim", docs_url=None, redoc_url=None, openapi_url=None)
 app.add_middleware(security.SecurityHeaders)
 if settings.allowed_origins:
     app.add_middleware(CORSMiddleware, allow_origins=settings.allowed_origins, allow_methods=["GET", "POST"],

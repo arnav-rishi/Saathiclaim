@@ -1,7 +1,7 @@
 # Render blueprint (one option; any HTTPS host with WebSocket support works: Railway, Fly.io, a VM behind Caddy).
 services:
   - type: web
-    name: claimvoice
+    name: saathi-claim
     runtime: docker
     plan: free
     region: singapore

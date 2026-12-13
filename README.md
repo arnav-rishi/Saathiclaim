@@ -1,6 +1,6 @@
-# ClaimVoice — roadside motor-claim intake by voice
+# Saathi Claim — roadside motor-claim intake by voice
 
-**HackOdisha 6.0 · Gnani Problem Statement 2.** A policyholder presses one button at the roadside and speaks in any of 10 Indian languages (code-mix welcome). ClaimVoice captures every field of a motor claim, reads IDs back **character by character**, takes **spoken segment-level corrections** ("MX nahi, MK"), and puts **injury safety above everything**: any sign that someone is hurt triggers an instant "call 112" and pauses the claim.
+**HackOdisha 6.0 · Gnani Problem Statement 2.** A policyholder presses one button at the roadside and speaks in any of 10 Indian languages (code-mix welcome). Saathi Claim captures every field of a motor claim, reads IDs back **character by character**, takes **spoken segment-level corrections** ("MX nahi, MK"), and puts **injury safety above everything**: any sign that someone is hurt triggers an instant "call 112" and pauses the claim.
 
 Built on Gnani **Prisma v3.0** (streaming STT), **Evon v3.5** (understanding) and **Timbre v3.0** (streaming TTS). No Gnani Agent Builder.
 
@@ -10,7 +10,7 @@ Built on Gnani **Prisma v3.0** (streaming STT), **Evon v3.5** (understanding) an
 
 ## What judges score, and how we handle it
 
-| Rubric point | How ClaimVoice handles it |
+| Rubric point | How Saathi Claim handles it |
 |---|---|
 | **Exact policy & vehicle numbers** (a wrong one costs double) | IDs never go through the LLM. Spoken-form **normalizer** (digit/letter words in 10 languages, "double four", "M for Mango", native digits) → **validators** (Indian plate regex incl. BH series, state/UT codes, position-aware 0/O 1/I 5/S repair) → **confusable-aware registry match** (M/N, B/D/P/T, S/F/X, 5/9 …) → **character read-back** → caller must confirm. The claim **cannot complete** until every ID is confirmed. |
 | **Corrections** | Segment-level: "nahi, MX nahi, MK", "it's MK not MX", "MX ki jagah MK", "last ka number 7 hai", "last two digits 21", "series MK hai", "phir se bolta hoon", or just "MK hai". Only that segment changes; the full number is read back again. |
@@ -18,7 +18,7 @@ Built on Gnani **Prisma v3.0** (streaming STT), **Evon v3.5** (understanding) an
 | **Injury handling** | Asked as the 2nd question, **and** a detector runs on *every* utterance before slot filling: multilingual keywords with negation handling ("koi hurt nahi hua" = safe, "chot nahi lagi par khoon aa raha" = **hurt**), biased to positive, plus an async Evon classifier that can interrupt late, plus an optional custom model (Adaption) in shadow mode. Positive → pre-generated "Please call 112 right now" plays instantly, status `halted_injury`, no slot questions until the caller says they are safe. |
 | **No promises** | System rule + an output **guardrail on every reply** (approval, payout, "not your fault", guarantees … in English, Hindi and South Indian languages). Outcome questions get a neutral "the insurer will review". Tested against every template in all 10 languages. |
 | **Explainability** | "How I heard your numbers" shows every step per ID: what you said → normalized characters → auto-repairs → registry sound-alike suggestion → each voice correction → confirmed. Stored on the claim as `meta.id_trace`. |
-| **Human review** | `/adjuster` (ADMIN_TOKEN): every claim with status, injury flag, registry badges, correction counts, full transcript and ID trace. ClaimVoice gathers facts; a person decides approval, amount and fault. |
+| **Human review** | `/adjuster` (ADMIN_TOKEN): every claim with status, injury flag, registry badges, correction counts, full transcript and ID trace. Saathi Claim gathers facts; a person decides approval, amount and fault. |
 | **Noise** | Browser `noiseSuppression` / `echoCancellation` / `autoGainControl`, 256 ms pre-roll so the first syllable is never clipped, read-back+confirm loop, and a **measured accuracy table** (below). |
 | **Any supported language** | Prompts in hi, en, kn, ta, te, bn, mr, gu, pa, ml. First utterance auto-detected (`indic-auto`), then locked to `<lang>-IN,en-IN` so English terms survive code-mix. Language picker as manual override. |
 

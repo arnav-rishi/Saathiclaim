@@ -1,5 +1,5 @@
 "use strict";
-// ClaimVoice browser client: push-to-talk capture, WebSocket protocol, streamed PCM playback, live claim card.
+// Saathi Claim browser client: push-to-talk capture, WebSocket protocol, streamed PCM playback, live claim card.
 (() => {
   const $ = (id) => document.getElementById(id);
   const S = {

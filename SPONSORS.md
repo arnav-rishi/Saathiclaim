@@ -1,4 +1,4 @@
-# Sponsor products used in ClaimVoice
+# Sponsor products used in Saathi Claim
 
 The live voice path (STT → understanding → TTS) is entirely **Gnani**. The other sponsors measure, secure and document it, measure, secure and document it. None of them touch the ID-accuracy path.
 
@@ -38,6 +38,7 @@ _Screenshot: Gnani console credit usage_ → `docs/img/gnani_usage.png`
   - [app/services/injury_model.py](app/services/injury_model.py) runs the model as a third detector layer.
   - [tools/injury_model_server.py](tools/injury_model_server.py) serves downloaded weights.
 - **Policy:** the model runs in **shadow mode** and its verdicts are logged next to the keyword and Evon verdicts (hashed text, no PII). It moves to the live path (`INJURY_MODEL_LIVE=true`) only if it raises recall without adding latency.
+- **Run:** AutoScientist run `66971e9d-0342-4864-83c5-4d27f31bb5bd`, started from code with [tools/adaption_train.py](tools/adaption_train.py). Base model Qwen 3.5 4B with LoRA, 145 training rows, 3 iterations. **Succeeded with a best win rate of 0.47** against the baseline; the 0.70 early-stop target was not reached, so a larger dataset is the next lever. Screenshot: `docs/img/adaption_run.png`
 - Before/after: `python -m eval.run_injury_eval --evon --model`
 
 | layer | recall | false alarms | latency |
@@ -54,12 +55,14 @@ Hardening already in place:
 - Rate limits, frame/turn/text/session size caps, and a per-IP concurrency cap.
 - No OpenAPI or docs endpoints, PII-redacting logs, and a non-root container.
 
-Steps: deploy → scan the live URL at https://getargosx.com/events/hackodisha-6 → fix → rescan.
+Steps: deployed to https://claimvoice-nwyb.onrender.com → scanned with ArgosX (https://getargosx.com/events/hackodisha-6) → fixed each finding one at a time with a regression test → redeployed → rescanned.
 
 | | score | notes |
 |---|---|---|
-| before | _fill_ | |
-| after fixes | _fill_ | |
+| first scan | _fill_ | 7 findings, all LOW: accessibility (heading order, main landmark, content outside landmarks) and SEO (Open Graph tags, canonical link). No security findings. |
+| after fixes | **99** | Headings now step one level at a time; one `<main>` landmark wraps all content; Open Graph tags + 1200×630 share card; canonical links on every page. Guarded by `tests/test_html_a11y_seo.py` |
+
+Screenshot: `docs/img/argosx_score.png`
 
 ## Graphify: repo knowledge graph
 

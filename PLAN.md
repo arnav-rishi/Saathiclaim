@@ -1,4 +1,4 @@
-# ClaimVoice: build plan (working document)
+# Saathi Claim: build plan (working document)
 
 Source: "HackOdisha 6.0 Winning Plan: Voice Claim Intake Agent" (Gnani PS2).
 Scope of this build: everything except deployment and real API keys.
